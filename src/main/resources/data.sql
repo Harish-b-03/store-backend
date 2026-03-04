@@ -1,47 +1,83 @@
--- Gadgets
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000001, 'iMac', 'iMac takes a leap in performance and AI capability with the M4 chip. A faster CPU makes everything you do even snappier. An advanced GPU with hardware-accelerated ray tracing delivers unbelievably realistic graphics. The enhanced Media Engine lets you edit multiple streams of 4K video smoothly. Up to 32GB of faster unified memory enables frictionless gameplay and seamless multitasking across apps. And our powerful Neural Engine makes on-device Apple Intelligence soar.', 'gadgets', 139990, 4.95, 192);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000002, 'Samsung Galaxy Watch 6', 'A premium smartwatch with advanced health tracking, GPS, and LTE.', 'gadgets', 39990, 4.8, 300);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000003, 'Sony WH-1000XM5', 'Industry-leading noise-canceling headphones with superior sound quality.', 'gadgets', 29990, 4.7, 120);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000004, 'Dell XPS 13', 'A sleek and powerful ultrabook with Intel i7 and a stunning OLED display.', 'gadgets', 119990, 4.6, 80);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000005, 'Kindle Paperwhite', 'A waterproof e-reader with a glare-free display and adjustable warm light.', 'gadgets', 13990, 4.9, 500);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000006, 'GoPro HERO12 Black', 'A rugged action camera with 5.3K video and HyperSmooth stabilization.', 'gadgets', 49990, 4.8, 200);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000007, 'Bose SoundLink Revolve+', 'A portable Bluetooth speaker with 360-degree sound and deep bass.', 'gadgets', 24990, 4.7, 150);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000008, 'Logitech MX Master 3S', 'An ergonomic mouse with ultra-fast scrolling and customizable buttons.', 'gadgets', 8990, 4.8, 400);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000009, 'Anker PowerCore 26800mAh', 'A high-capacity power bank with fast charging and triple USB ports.', 'gadgets', 6990, 4.8, 350);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000010, 'DJI Mini 4 Pro', 'A lightweight drone with 4K HDR video, 3-axis gimbal, and obstacle avoidance.', 'gadgets', 85990, 4.9, 100);
+-- Products from FakeStore API — all 20 products
 
--- Jewelry
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000011, 'Tiffany Diamond Necklace', 'A timeless diamond pendant set in platinum from Tiffany & Co.', 'jewelry', 359990, 5.0, 10);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000012, 'Cartier Love Bracelet', 'A classic 18K gold bracelet with signature screw motifs.', 'jewelry', 450000, 4.9, 25);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000013, 'Swarovski Crystal Earrings', 'Elegant drop earrings featuring precision-cut Swarovski crystals.', 'jewelry', 12990, 4.8, 150);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000014, 'Pandora Charm Bracelet', 'A customizable sterling silver bracelet with unique charms.', 'jewelry', 9990, 4.7, 200);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000015, 'Blue Nile Pearl Necklace', 'A sophisticated freshwater pearl necklace with a gold clasp.', 'jewelry', 24990, 4.8, 100);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000016, 'Bvlgari Serpenti Ring', 'An exquisite 18K gold ring with pavé diamonds.', 'jewelry', 319990, 4.9, 15);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000017, 'Chopard Happy Hearts Earrings', 'Luxurious earrings with heart-shaped diamonds and rose gold.', 'jewelry', 189990, 5.0, 20);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000018, 'Tanishq Gold Bangle', 'An intricately designed 22K gold bangle.', 'jewelry', 79990, 4.8, 50);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000019, 'Mikimoto Pearl Ring', 'A stunning Akoya pearl ring with diamond accents.', 'jewelry', 159990, 4.9, 30);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000020, 'Harry Winston Diamond Studs', 'Timeless diamond stud earrings in platinum settings.', 'jewelry', 559990, 5.0, 8);
+INSERT INTO products (title, description, price, category, image, rate, count) VALUES
+-- Electronics
+('Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops',
+ 'Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday',
+ 109.95, 'men''s clothing', 'https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png', 3.9, 120),
 
--- Men Clothing
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000021, 'Raymond Formal Shirt', 'A classic white formal shirt made from premium cotton.', 'men-clothing', 1990, 4.7, 300);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000022, 'Levi’s 501 Jeans', 'Iconic straight-fit jeans with durable denim construction.', 'men-clothing', 3990, 4.8, 400);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000023, 'Polo Ralph Lauren T-Shirt', 'A breathable cotton polo with the signature pony logo.', 'men-clothing', 5990, 4.9, 250);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000024, 'Nike Sports Jacket', 'A lightweight sports jacket with water-resistant fabric.', 'men-clothing', 7990, 4.8, 150);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000025, 'Zara Slim-Fit Blazer', 'A tailored blazer with a modern slim-fit design.', 'men-clothing', 12990, 4.7, 100);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000026, 'Adidas Training Shorts', 'Moisture-wicking training shorts with a comfortable fit.', 'men-clothing', 2990, 4.8, 200);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000027, 'H&M Hooded Sweatshirt', 'A cozy hoodie with a minimalist design.', 'men-clothing', 2490, 4.9, 350);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000028, 'Van Heusen Suit', 'A sharp tailored suit for formal occasions.', 'men-clothing', 14990, 4.8, 50);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000029, 'Tommy Hilfiger Chinos', 'Stretchy chinos with a stylish slim-fit.', 'men-clothing', 6990, 4.7, 150);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000030, 'Uniqlo Heattech Turtleneck', 'A warm and lightweight turtleneck for winter.', 'men-clothing', 2990, 4.9, 180);
+('Mens Casual Premium Slim Fit T-Shirts',
+ 'Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight & soft fabric for breathable and comfortable wearing.',
+ 22.30, 'men''s clothing', 'https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png', 4.1, 259),
 
--- Women Clothing
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000031, 'Forever 21 Maxi Dress', 'A flowy maxi dress with floral prints.', 'women-clothing', 2490, 4.7, 250);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000032, 'H&M Winter Coat', 'A double-breasted wool-blend winter coat.', 'women-clothing', 8990, 4.8, 120);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000033, 'Zara Wrap Dress', 'A chic wrap dress with a flattering silhouette.', 'women-clothing', 5990, 4.8, 180);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000034, 'Levi’s Skinny Jeans', 'High-rise skinny jeans with a stretch fit.', 'women-clothing', 4490, 4.9, 220);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000035, 'Nike Sports Bra', 'A supportive sports bra for high-intensity workouts.', 'women-clothing', 3490, 4.8, 300);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000036, 'Mango Pleated Skirt', 'A midi pleated skirt with a satin finish.', 'women-clothing', 3990, 4.7, 200);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000037, 'Uniqlo Airism Blouse', 'A breathable and lightweight blouse for daily wear.', 'women-clothing', 1990, 4.9, 400);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000038, 'Adidas Training Leggings', 'Stretchy leggings with a high-waist design.', 'women-clothing', 3990, 4.8, 320);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000039, 'Gucci Wool Sweater', 'A luxurious wool sweater with iconic Gucci patterns.', 'women-clothing', 74990, 5.0, 50);
-INSERT INTO products (id, title, description, category, price, rating, available_stock) VALUES (10000040, 'Tommy Hilfiger Denim Jacket', 'A classic denim jacket with a cropped fit.', 'women-clothing', 5990, 4.8, 180);
+('Mens Cotton Jacket',
+ 'Great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors.',
+ 55.99, 'men''s clothing', 'https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png', 4.7, 500),
+
+('Mens Casual Slim Fit',
+ 'The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on this page.',
+ 15.99, 'men''s clothing', 'https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png', 2.1, 430),
+
+('John Hardy Women''s Legends Naga Gold & Silver Dragon Bracelet',
+ 'From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean''s pearl. Wear facing inward to reflect positive energy and abundance.',
+ 695.00, 'jewelery', 'https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png', 4.6, 400),
+
+('Solid Gold Petite Micropave',
+ 'Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States.',
+ 168.00, 'jewelery', 'https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png', 3.9, 70),
+
+('White Gold Plated Princess',
+ 'Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for special occasions.',
+ 9.99, 'jewelery', 'https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png', 3.0, 400),
+
+('Pierced Owl Rose Gold Plated Stainless Steel Double',
+ 'Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Stainless Steel',
+ 10.99, 'jewelery', 'https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png', 1.9, 100),
+
+('WD 2TB Elements Portable External Hard Drive - USB 3.0',
+ 'USB 3.0 and USB 2.0 Compatibility Fast data transfers Improve PC Performance High compatibility',
+ 64.00, 'electronics', 'https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png', 3.3, 203),
+
+('SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s',
+ 'Easy upgrade for faster boot up, shutdown, games, and applications. Boasts up to 535MB/s sequential read speeds and 350MB/s seq. write speeds.',
+ 109.00, 'electronics', 'https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_.jpg', 2.9, 470),
+
+('Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5',
+ '3D NAND flash are applied to deliver high transfer speeds Remarkable transfer speeds that enable faster bootup and improved overall system performance.',
+ 109.00, 'electronics', 'https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png', 4.8, 319),
+
+('WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive',
+ 'Expand your PS4 gaming experience, Play anywhere Fast and easy, setup Sleek design with high capacity, 3-year manufacturer''s limited warranty.',
+ 114.00, 'electronics', 'https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png', 4.8, 400),
+
+('Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin',
+ '21. 5 inches Full HD (1920 x 1080) widescreen IPS display And Radeon free Sync technology. No compatibility for VESA Mount. Dolby Vision Supported.',
+ 599.00, 'electronics', 'https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png', 2.9, 250),
+
+('Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor',
+ '49 INCH SUPER ULTRAWIDE 32:9 CURVED GAMING MONITOR with dual 27 inch screen side by side QUANTUM DOT (QLED) TECHNOLOGY,HDR support.',
+ 999.99, 'electronics', 'https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_t.png', 2.2, 140),
+
+('BIYLACLESEN Women''s 3-in-1 Ski & Snowboard Jacket',
+ 'Note:The Jackets is US standard size, Please choose size as your usual wear Material: 100% Polyester; Detachable Liner Fabric: Warm Fleece.',
+ 56.99, 'women''s clothing', 'https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png', 2.6, 235),
+
+('Lock and Love Women''s Removable Hooded Faux Leather Moto Biker Jacket',
+ '100% POLYURETHANE(shell) 100% POLYESTER(lining) 75% POLYESTER 25% COTTON (Detachable Hood Lining); Adjustable waist belt; Zipper',
+ 29.95, 'women''s clothing', 'https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png', 2.9, 340),
+
+('Rain Jacket Women Windbreaker Striped Climbing Raincoats',
+ 'Lightweight perfet for trip or casual wear---Long sleeve with hooded, adjustable drawstring waist design. Button and zipper front closure raincoat.',
+ 39.99, 'women''s clothing', 'https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png', 3.8, 679),
+
+('MBJ Women''s Solid Short Sleeve Boat Neck V',
+ '95% RAYON 5% SPANDEX, Made in USA or Imported, Do Not Bleach, Lightweight fabric with great stretch for comfort, Ribbed on sleeves and neckline.',
+ 9.85, 'women''s clothing', 'https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png', 4.7, 130),
+
+('Opna Women''s Short Sleeve Moisture',
+ '100% Polyester, Machine wash, 100% Polyester, Machine wash, Comes with a mousetrap',
+ 7.95, 'women''s clothing', 'https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png', 4.5, 146),
+
+('DANVOUY Womens T Shirt Casual Cotton Short',
+ '95% COTTON, 5% SPANDEX, Made in USA or Imported, Do Not Bleach, Restitching Neckline for durability and a modern look.',
+ 12.99, 'women''s clothing', 'https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png', 3.6, 145);
